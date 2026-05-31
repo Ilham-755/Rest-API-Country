@@ -1,0 +1,124 @@
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);
+    min-height: 100vh;
+}
+
+.search-card {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+    border-radius: 15px !important;
+}
+
+.search-input {
+    border: 2px solid #8ec5fc;
+    border-radius: 10px;
+}
+
+.search-input:focus {
+    border-color: #6a11cb;
+    box-shadow: 0 0 10px rgba(106, 17, 203, 0.2);
+}
+
+.btn-search {
+    background: linear-gradient(to right, #ff416c, #ff4b2b);
+    border: none;
+    border-radius: 10px;
+    transition: transform 0.2s, opacity 0.2s;
+}
+
+.btn-search:hover {
+    transform: scale(1.03);
+    opacity: 0.9;
+}
+
+.main-card {
+    background: #ffffff;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    border-radius: 15px !important;
+    overflow: hidden;
+}
+
+.main-card-header {
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+    font-size: 1.2rem;
+    padding: 15px 20px;
+}
+
+.country-title {
+    color: #333333;
+    font-weight: 800;
+    border-bottom: 3px solid #ff4b2b;
+    padding-bottom: 5px;
+    display: inline-block;
+}
+
+.main-flag {
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    border: 3px solid #fff;
+}
+
+.info-box {
+    background-color: #f7f9fc;
+    border-left: 5px solid #4facfe;
+    transition: background-color 0.2s;
+}
+
+.info-box:hover {
+    background-color: #edf2f9;
+}
+
+.info-label {
+    font-weight: 600;
+    color: #555;
+}
+
+.info-value {
+    font-weight: 700;
+    color: #111;
+}
+
+.neighbor-section-card {
+    background: #ffffff;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    border-radius: 15px !important;
+    overflow: hidden;
+}
+
+.neighbor-card-header {
+    background: linear-gradient(to right, #11998e, #38ef7d);
+    font-size: 1.2rem;
+    padding: 15px 20px;
+}
+
+.neighbor-card {
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #e1e8ed;
+    background: #fff;
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+}
+
+.neighbor-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+.neighbor-flag {
+    height: 75px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.animate-fade {
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
